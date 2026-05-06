@@ -1,0 +1,68 @@
+:root {
+  --bg: #000000;
+  --text: #ffffff;
+  --accent: #daff00; /* Acid Green */
+  --secondary: #ff3e00; /* Bright Orange */
+  --border-size: 3px;
+  --font-heading: 'Bungee', cursive;
+  --font-body: 'Space Grotesk', sans-serif;
+  --shadow: 6px 6px 0px #000000;
+  --shadow-accent: 6px 6px 0px var(--accent);
+  --shadow-secondary: 6px 6px 0px var(--secondary);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+a:hover {
+  background: var(--accent);
+  color: #000;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #111;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border: 2px solid #000;
+}
+
+/* Selection */
+::selection {
+  background: var(--accent);
+  color: #000;
+}
