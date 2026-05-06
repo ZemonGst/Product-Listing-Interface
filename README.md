@@ -1,16 +1,25 @@
-# React + Vite
+# Product Listing Interface
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Setup
 
-Currently, two official plugins are available:
+1. Clone the repository to your local machine.
+2. Navigate to the project directory.
+3. Install dependencies using the command:
+   ```bash
+   bun install
+   ```
+4. Start the development server using the command:
+   ```bash
+   bun run dev
+   ```
+5. Open your browser and navigate to the local URL provided in the terminal.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Application Flow
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Initialization: The application mounts and the App component initializes state for products, loading, and error handling.
+2. Data Fetching: A useEffect hook triggers an asynchronous call to the fetchProducts service located in src/services/api.js.
+3. API Integration: The service sends a GET request to the FreeAPI public random products endpoint.
+4. State Management: Upon a successful response, the raw product data is extracted and stored in the products state.
+5. Rendering: The UI renders a stylized header and a grid container.
+6. Component Display: Each product in the state is mapped to a product-card component which displays the thumbnail image, category tag, title, and price.
+7. User Interaction: The interface provides hover effects for product cards and a click-responsive grab button for each item.
